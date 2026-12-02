@@ -1,6 +1,4 @@
-# İHA Elektrik Güç Sistemi Tasarımı
-
-**Durum: Devam ediyor**
+# UAV Electrical Power System - Devam Ediyor
 
 İHA elektrik güç sistemi mimarisini oluşturmak, çalışma koşullarına göre elektrik yüklerini analiz etmek ve standartlardaki tasarım/analiz beklentilerini mühendislik çalışmasına dönüştürmek amacıyla yürüttüğüm kişisel portföy çalışmasıdır.
 ## Çalışma kapsamı
