@@ -2,8 +2,7 @@
 
 **Durum: Devam ediyor**
 
-İHA elektrik güç sistemi mimarisini oluşturmak, çalışma koşullarına göre elektrik yüklerini analiz etmek ve standartlardaki tasarım/analiz beklentilerini mühendislik çalışmasına dönüştürmek amacıyla yürüttüğüm kişisel portföy çalışmasıdır. Bu çalışma TUSAŞ adına veya TUSAŞ bünyesinde yapılmamıştır; kurumla bir bağlantısı yoktur.
-
+İHA elektrik güç sistemi mimarisini oluşturmak, çalışma koşullarına göre elektrik yüklerini analiz etmek ve standartlardaki tasarım/analiz beklentilerini mühendislik çalışmasına dönüştürmek amacıyla yürüttüğüm kişisel portföy çalışmasıdır.
 ## Çalışma kapsamı
 
 - Güç üretimi, güç dönüştürme, ana bara, güç dağıtım birimi (PDU), batarya ve yük gruplarını içeren kavramsal sistem mimarisi
