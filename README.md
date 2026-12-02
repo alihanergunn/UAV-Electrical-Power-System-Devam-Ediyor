@@ -6,14 +6,15 @@
 ## Çalışma kapsamı
 
 - Güç üretimi, güç dönüştürme, ana bara, güç dağıtım birimi (PDU), batarya ve yük gruplarını içeren kavramsal sistem mimarisi
-- Farklı işletim/uçuş koşulları için elektrik yüklerinin belirlenmesi ve bağlı yük çizelgesinin hazırlanması
+- 
 - Kaynak kapasitesi ve kullanımının; sürekli, kısa süreli ve geçici talepler açısından değerlendirilmesi
 - Batarya desteği ve harici yer güç kaynağı senaryolarının analizi
 - Jeneratör kaybı gibi durumlarda yük önceliklendirme ve yük atma yaklaşımının incelenmesi
-- MIL-W-5088, MIL-E-7016F ve MIL-STD-704F dokümanlarının ilgili mühendislik konuları kapsamında incelenmesi
+- MIL-W-5088L üzerinden kablaj kontrol listesi oluşturulması (Tamamlandı.)
+- MIL-STD-704F sınırlarına uygun gerilim, gerilim düşümü, frekans gibi değerleri sağlayacak Matlab/Simülink ile hava aracı güç sistemi tasarımı analizi yapılması. 
 - Standart yorumlarını kablaj ve elektrik güç sistemi kontrollerinde kullanılabilecek özgün bir teknik rehber/ kontrol raporuna dönüştürme çalışması
-
-Standart incelemeleri ve sistem analizleri halen geliştirilmektedir. Bu depoda belirli bir standarda uygunluk, sertifikasyon veya uçuşa elverişlilik iddiası bulunmaz. Tasarım kabulleri ve hesaplar ön çalışmadır; doğrulama ve gözden geçirmeye tabidir.
+- MIL-E-7016F ya göre connected load chart, kaynak kapasite analizi ve uçuş durumlarına göre yük analizi yapılması.
+Standart incelemeleri ve sistem analizleri halen geliştirilmektedir.
 
 ## Mimari taslak
 
@@ -35,6 +36,3 @@ Standart incelemeleri ve sistem analizleri halen geliştirilmektedir. Bu depoda 
 4. Standart incelemelerini özgün, izlenebilir bir kontrol rehberi olarak düzenleme
 5. Paylaşılabilir analiz çıktıları ve güncel mimari çizimleri yayımlama
 
-## Yayın kapsamı
-
-Bu public portföy deposu, özgün ve paylaşılabilir çalışma çıktıları için hazırlanmıştır. Standartların tam metinleri, üretici veri sayfaları ve üçüncü taraf raporları bu depoya kopyalanmamıştır. Ayrıntılı ekipman/yük çalışma kitapları da paylaşılabilirlik ve teknik kapsam gözden geçirilene kadar yayımlanmamıştır.
