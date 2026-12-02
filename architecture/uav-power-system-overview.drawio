@@ -1,0 +1,117 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Sayfa-1" id="K0E1nsQYXaxLBIIDX2uu">
+    <mxGraphModel dx="515" dy="285" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fuplcW_Uaz95S1zztgw1-40" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Essential" vertex="1">
+          <mxGeometry height="30" width="60" x="354" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="fuplcW_Uaz95S1zztgw1-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;G1&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="80" x="260" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="fuplcW_Uaz95S1zztgw1-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;G2&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="80" x="540" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="fuplcW_Uaz95S1zztgw1-9" edge="1" parent="1" source="fuplcW_Uaz95S1zztgw1-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fuplcW_Uaz95S1zztgw1-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Rectifier" vertex="1">
+          <mxGeometry height="20" width="50" x="274" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="fuplcW_Uaz95S1zztgw1-15" edge="1" parent="1" source="fuplcW_Uaz95S1zztgw1-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="fuplcW_Uaz95S1zztgw1-14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fuplcW_Uaz95S1zztgw1-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="MAIN BUS A" vertex="1">
+          <mxGeometry height="20" width="331" x="274" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="fuplcW_Uaz95S1zztgw1-22" edge="1" parent="1" source="fuplcW_Uaz95S1zztgw1-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="314.04999999999995" y="400.05" />
+            </Array>
+            <mxPoint x="384" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fuplcW_Uaz95S1zztgw1-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="PDU A" vertex="1">
+          <mxGeometry height="20" width="50" x="289" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="fuplcW_Uaz95S1zztgw1-24" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="244" y="400" as="sourcePoint" />
+            <mxPoint x="314" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fuplcW_Uaz95S1zztgw1-25" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="244" y="400" as="sourcePoint" />
+            <mxPoint x="244" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fuplcW_Uaz95S1zztgw1-26" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="313.52" y="400" as="sourcePoint" />
+            <mxPoint x="313.52" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fuplcW_Uaz95S1zztgw1-27" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="383.94000000000005" y="400" as="sourcePoint" />
+            <mxPoint x="383.94000000000005" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fuplcW_Uaz95S1zztgw1-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Mission Load" vertex="1">
+          <mxGeometry height="30" width="60" x="284" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="fuplcW_Uaz95S1zztgw1-43" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Non-Essential" vertex="1">
+          <mxGeometry height="30" width="60" x="214" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="fuplcW_Uaz95S1zztgw1-51" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Battery" vertex="1">
+          <mxGeometry height="30" width="50" x="505" y="364.96" as="geometry" />
+        </mxCell>
+        <mxCell id="fuplcW_Uaz95S1zztgw1-52" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="BMS" vertex="1">
+          <mxGeometry height="20" width="35" x="512.5" y="449.96" as="geometry" />
+        </mxCell>
+        <mxCell id="fuplcW_Uaz95S1zztgw1-62" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="DC-DC" vertex="1">
+          <mxGeometry height="20" width="50" x="274" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="fuplcW_Uaz95S1zztgw1-75" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="fuplcW_Uaz95S1zztgw1-77">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="581" y="150" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fuplcW_Uaz95S1zztgw1-76" edge="1" parent="1" source="fuplcW_Uaz95S1zztgw1-77" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="581" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fuplcW_Uaz95S1zztgw1-77" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Rectifier" vertex="1">
+          <mxGeometry height="20" width="50" x="555" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="fuplcW_Uaz95S1zztgw1-78" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="DC-DC" vertex="1">
+          <mxGeometry height="20" width="50" x="555" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="fuplcW_Uaz95S1zztgw1-80" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=0.872;entryY=1.002;entryDx=0;entryDy=0;entryPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="530" y="364.96" as="sourcePoint" />
+            <mxPoint x="530.0799999999999" y="289.99999999999994" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fuplcW_Uaz95S1zztgw1-81" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="fuplcW_Uaz95S1zztgw1-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="300" y="170" as="sourcePoint" />
+            <mxPoint x="350" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fuplcW_Uaz95S1zztgw1-82" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="fuplcW_Uaz95S1zztgw1-51" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="530" y="450" as="sourcePoint" />
+            <mxPoint x="530" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
